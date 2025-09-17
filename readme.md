@@ -1,0 +1,2 @@
+## Esta es la idea de mi proyecto:
+> voy a hacer una pagina web que de informacion de causas, consecuencias, animales en peligro de extension, medio ambiente, cambio climatico, como manejar la energia correctamente en el hogar, como podemos ayudar desde casa a ayudar el medio ambiente y dar soluciones a todos los problemas anteriores. Esto con el fin de promover la diversidad en el medio ambiente y para alargar la vida de nuestro querido planeta desde el hogar
